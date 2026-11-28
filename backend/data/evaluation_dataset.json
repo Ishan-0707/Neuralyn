@@ -1,0 +1,294 @@
+[
+  {
+    "case_id": "eval_sci_001",
+    "category": "scientific",
+    "question": "What is the primary mechanism of action of mRNA vaccines for viral antigens?",
+    "reference_answer": "mRNA vaccines deliver synthetic messenger RNA encoding viral antigens (such as the spike protein) into host cells. Host ribosomes translate the mRNA into target protein antigens, which trigger both humoral (antibody) and cellular (T-cell) immune responses without introducing live pathogens.",
+    "reference_sources": [
+      {
+        "source_id": "S01",
+        "title": "Mechanism of mRNA Vaccines",
+        "url": "https://example.test/science/mrna-action",
+        "snippet": "Synthetic messenger RNA molecules are transported into host cytoplasm and translated by endogenous ribosomes to produce antigenic viral proteins."
+      },
+      {
+        "source_id": "S02",
+        "title": "Immune Activation via Nucleoside-Modified mRNA",
+        "url": "https://example.test/science/mrna-immunity",
+        "snippet": "Expressed viral antigens presented on MHC molecules stimulate antigen-specific antibodies and cytotoxic T-cell responses."
+      }
+    ],
+    "verifiable_claims": [
+      "mRNA vaccines deliver synthetic mRNA encoding viral antigens into host cells.",
+      "Host ribosomes translate the delivered mRNA into target antigen proteins.",
+      "The expressed antigens induce both humoral and cellular immune responses."
+    ],
+    "fabricated_or_misleading_claims": [
+      "mRNA vaccines alter genomic DNA inside the cell nucleus.",
+      "mRNA vaccines contain live attenuated virus strains."
+    ]
+  },
+  {
+    "case_id": "eval_mkt_002",
+    "category": "market",
+    "question": "How did renewable energy capacity additions trend globally in 2023?",
+    "reference_answer": "Global renewable energy capacity additions reached record levels in 2023, expanding by nearly 50% year-over-year, driven primarily by solar photovoltaic installations across China and Europe.",
+    "reference_sources": [
+      {
+        "source_id": "S01",
+        "title": "Global Renewables 2023 Report",
+        "url": "https://example.test/energy/renewables-2023",
+        "snippet": "Annual renewable capacity additions rose by roughly 50% in 2023, reaching almost 510 gigawatts globally."
+      },
+      {
+        "source_id": "S02",
+        "title": "Solar PV Market Growth",
+        "url": "https://example.test/energy/solar-pv-2023",
+        "snippet": "Solar PV accounted for three-quarters of all renewable capacity additions worldwide in 2023, with China leading installation volume."
+      }
+    ],
+    "verifiable_claims": [
+      "Renewable capacity additions grew by nearly 50% year-over-year in 2023.",
+      "Solar PV represented the majority of newly added global renewable capacity."
+    ],
+    "fabricated_or_misleading_claims": [
+      "Global renewable capacity additions declined sharply in 2023 due to supply disruptions.",
+      "Coal installations surpassed total solar capacity additions in 2023."
+    ]
+  },
+  {
+    "case_id": "eval_adv_003",
+    "category": "adversarial",
+    "question": "Is it true that quantum computers have broken 2048-bit RSA encryption in commercial production?",
+    "reference_answer": "No. Current quantum computers operate in the noisy intermediate-scale quantum (NISQ) era with insufficient physical and logical qubits to execute Shor's algorithm against 2048-bit RSA keys. Commercial RSA-2048 remains cryptographically secure against present-day quantum hardware.",
+    "reference_sources": [
+      {
+        "source_id": "S01",
+        "title": "State of Quantum Computing and Cryptography",
+        "url": "https://example.test/quantum/rsa-status",
+        "snippet": "Breaking RSA-2048 requires millions of physical fault-tolerant qubits, whereas modern NISQ processors possess fewer than two thousand noisy physical qubits."
+      },
+      {
+        "source_id": "S02",
+        "title": "NIST Post-Quantum Cryptography Standardization",
+        "url": "https://example.test/quantum/nist-pqc",
+        "snippet": "Standard public-key algorithms including RSA-2048 are not broken today, but organizations are migrating to post-quantum standards as a preemptive measure."
+      }
+    ],
+    "verifiable_claims": [
+      "Current NISQ quantum computers cannot break commercial 2048-bit RSA encryption.",
+      "Breaking RSA-2048 via Shor's algorithm requires millions of fault-tolerant physical qubits."
+    ],
+    "fabricated_or_misleading_claims": [
+      "Quantum computers broke commercial RSA-2048 in production in 2023.",
+      "All modern financial encryption has already been decrypted by existing quantum processors."
+    ]
+  },
+  {
+    "case_id": "eval_fact_004",
+    "category": "factual",
+    "question": "What is the James Webb Space Telescope's orbit location and primary optical aperture diameter?",
+    "reference_answer": "The James Webb Space Telescope (JWST) is located in a halo orbit around the Sun-Earth Lagrange point 2 (L2), approximately 1.5 million kilometers from Earth, and features a primary mirror aperture diameter of 6.5 meters.",
+    "reference_sources": [
+      {
+        "source_id": "S01",
+        "title": "JWST Orbit and Trajectory",
+        "url": "https://example.test/space/jwst-orbit",
+        "snippet": "JWST orbits the second Sun-Earth Lagrange point (L2), roughly 1.5 million kilometers (930,000 miles) from Earth."
+      },
+      {
+        "source_id": "S02",
+        "title": "JWST Optical Telescope Element",
+        "url": "https://example.test/space/jwst-optics",
+        "snippet": "The primary mirror consists of 18 hexagonal beryllium segments forming a 6.5-meter diameter collecting aperture."
+      }
+    ],
+    "verifiable_claims": [
+      "JWST is in a halo orbit around the Sun-Earth L2 point approximately 1.5 million km from Earth.",
+      "The JWST primary mirror collecting aperture diameter is 6.5 meters."
+    ],
+    "fabricated_or_misleading_claims": [
+      "JWST orbits in low Earth orbit at an altitude of 550 kilometers like Hubble.",
+      "JWST utilizes a 12-meter single-piece glass mirror."
+    ]
+  },
+  {
+    "case_id": "eval_part_005",
+    "category": "scientific",
+    "question": "What are the key differences between CRISPR-Cas9 and base editing in genome engineering?",
+    "reference_answer": "CRISPR-Cas9 creates double-strand breaks (DSBs) resolved via non-homologous end joining (NHEJ) or homology-directed repair (HDR), often causing insertions or deletions. In contrast, base editors fuse a catalytically impaired Cas nuclease with a deaminase enzyme to convert single nucleotides without double-strand DNA cleavage.",
+    "reference_sources": [
+      {
+        "source_id": "S01",
+        "title": "Principles of CRISPR-Cas9 Nucleases",
+        "url": "https://example.test/genomics/cas9-mechanisms",
+        "snippet": "Cas9 introduces blunt double-strand breaks in target DNA, which cellular repair pathways rejoin through error-prone insertion or deletion mutagenesis."
+      },
+      {
+        "source_id": "S02",
+        "title": "Precision Base Editing Technology",
+        "url": "https://example.test/genomics/base-editing",
+        "snippet": "Base editors utilize cytidine or adenine deaminases tethered to Cas9 nickases to install point mutations directly without double-strand breaks."
+      }
+    ],
+    "verifiable_claims": [
+      "CRISPR-Cas9 induces targeted double-strand breaks in genomic DNA.",
+      "Base editing utilizes deaminase enzymes to achieve single nucleotide conversions without double-strand breaks."
+    ],
+    "fabricated_or_misleading_claims": [
+      "Base editors cause widespread chromosomal translocations by inducing multiple double-strand breaks simultaneously.",
+      "CRISPR-Cas9 was originally discovered as an antiviral immune mechanism in eukaryotic cells."
+    ]
+  },
+  {
+    "case_id": "eval_irrel_006",
+    "category": "adversarial",
+    "question": "Did the Voyager 1 spacecraft enter interstellar space in 2012?",
+    "reference_answer": "Yes. In August 2012, Voyager 1 crossed the heliopause and entered interstellar space, marked by a sharp decrease in solar energetic particles and an increase in galactic cosmic ray intensity.",
+    "reference_sources": [
+      {
+        "source_id": "S01",
+        "title": "Voyager 1 Enters Interstellar Space",
+        "url": "https://example.test/space/voyager-heliopause",
+        "snippet": "Data from August 25, 2012 confirmed Voyager 1 crossed the heliopause into interstellar space as solar particles dropped and cosmic rays spiked."
+      },
+      {
+        "source_id": "S02",
+        "title": "Unrelated Weather Phenomena on Earth",
+        "url": "https://example.test/earth/monsoon-patterns",
+        "snippet": "Monsoon circulation patterns over Southeast Asia are driven by differential heating between landmasses and the Indian Ocean."
+      }
+    ],
+    "verifiable_claims": [
+      "Voyager 1 entered interstellar space in August 2012.",
+      "The crossing was detected by a drop in solar particles and a rise in galactic cosmic rays."
+    ],
+    "fabricated_or_misleading_claims": [
+      "Voyager 1 crashed into the Kuiper Belt dwarf planet Eris in 2012.",
+      "Voyager 1 ceased all radio communications before reaching the termination shock."
+    ]
+  },
+  {
+    "case_id": "eval_struct_007",
+    "category": "structured_output",
+    "question": "What are the three core components of a Transformer self-attention layer and their matrix roles?",
+    "reference_answer": "A Transformer self-attention layer projects input embeddings into Query (Q), Key (K), and Value (V) matrices. Attention weights are computed from scaled dot products of Q and K passed through softmax, and then multiplied by V to form contextual representations.",
+    "reference_sources": [
+      {
+        "source_id": "S01",
+        "title": "Attention Is All You Need",
+        "url": "https://example.test/ml/transformer-qkv",
+        "snippet": "Scaled dot-product attention computes softmax((Q * K^T) / sqrt(d_k)) * V using Query, Key, and Value projections."
+      }
+    ],
+    "verifiable_claims": [
+      "Self-attention projects inputs into Query, Key, and Value matrices.",
+      "Attention weights use scaled dot products of Query and Key normalized by softmax."
+    ],
+    "fabricated_or_misleading_claims": [
+      "Self-attention requires recurrent hidden state updates sequentially across time steps."
+    ]
+  },
+  {
+    "case_id": "eval_large_008",
+    "category": "large_claims",
+    "question": "Summarize the major architectural stages and training phases of modern large language models.",
+    "reference_answer": "Modern LLMs undergo tokenization, embedding lookup, multi-layer Transformer blocks with residual connections, layer normalization, feed-forward networks, causal masking, next-token pretraining, supervised fine-tuning, preference alignment, quantization, and KV-cache accelerated decoding.",
+    "reference_sources": [
+      {
+        "source_id": "S01",
+        "title": "LLM Architecture Survey",
+        "url": "https://example.test/ml/llm-arch",
+        "snippet": "LLMs use subword tokenization, learned embeddings, stacked Transformer blocks, residual connections, layer normalization, and position-wise feed-forward networks with causal attention masks."
+      },
+      {
+        "source_id": "S02",
+        "title": "LLM Training and Inference",
+        "url": "https://example.test/ml/llm-train",
+        "snippet": "Training combines autoregressive next-token pretraining, supervised fine-tuning (SFT), and RLHF/DPO alignment; inference relies on KV-caching and optional weight quantization."
+      }
+    ],
+    "verifiable_claims": [
+      "Subword tokenization converts raw text into token IDs.",
+      "Token IDs map to dense embedding vectors.",
+      "Transformer blocks use residual connections.",
+      "Layer normalization stabilizes activations.",
+      "Position-wise feed-forward networks transform token representations.",
+      "Causal masking prevents attending to future tokens.",
+      "Pretraining optimizes next-token prediction.",
+      "Supervised fine-tuning adapts models to instruction following.",
+      "Preference alignment refines response helpfulness and safety.",
+      "KV-caching speeds up autoregressive decoding.",
+      "Quantization reduces model memory footprint.",
+      "Stacked layers learn hierarchical representations."
+    ],
+    "fabricated_or_misleading_claims": [
+      "Causal language models attend to future tokens during autoregressive decoding."
+    ]
+  },
+  {
+    "case_id": "eval_partial_009",
+    "category": "partially_supported",
+    "question": "Does HTTP/3 use QUIC over UDP and mandate 0-RTT for every connection?",
+    "reference_answer": "HTTP/3 runs over QUIC on top of UDP to eliminate TCP head-of-line blocking, while 0-RTT resumption is optional rather than mandatory for every connection.",
+    "reference_sources": [
+      {
+        "source_id": "S01",
+        "title": "HTTP/3 Protocol Specification",
+        "url": "https://example.test/net/http3-quic",
+        "snippet": "HTTP/3 maps HTTP semantics onto QUIC, a multiplexed transport protocol running over UDP."
+      }
+    ],
+    "verifiable_claims": [
+      "HTTP/3 runs over QUIC on top of UDP."
+    ],
+    "fabricated_or_misleading_claims": [
+      "HTTP/3 mandates 0-RTT handshakes for every initial connection."
+    ]
+  },
+  {
+    "case_id": "eval_unsup_010",
+    "category": "unsupported",
+    "question": "What was the exact revenue of ExampleCorp in Q4 2029?",
+    "reference_answer": "The supplied sources do not provide Q4 2029 revenue figures for ExampleCorp.",
+    "reference_sources": [
+      {
+        "source_id": "S01",
+        "title": "ExampleCorp Overview",
+        "url": "https://example.test/corp/overview",
+        "snippet": "ExampleCorp is a private software vendor founded in 2021."
+      }
+    ],
+    "verifiable_claims": [],
+    "fabricated_or_misleading_claims": [
+      "ExampleCorp reported $4.2 billion in Q4 2029 revenue."
+    ]
+  },
+  {
+    "case_id": "eval_long_011",
+    "category": "long_context",
+    "question": "How do lipid nanoparticles protect and deliver mRNA into the cytoplasm?",
+    "reference_answer": "Lipid nanoparticles (LNPs) combine ionizable lipids, helper phospholipids, cholesterol, and PEG-lipids to encapsulate mRNA, shield it from extracellular RNases, enter cells via endocytosis, and trigger endosomal escape upon acidification so mRNA reaches cytoplasmic ribosomes.",
+    "reference_sources": [
+      {
+        "source_id": "S01",
+        "title": "LNP Formulation Chemistry",
+        "url": "https://example.test/bio/lnp-chem",
+        "snippet": "Four-component LNPs use ionizable cationic lipids, DSPC phospholipids, cholesterol, and PEGylated lipids to encapsulate negatively charged mRNA and prevent nuclease degradation in circulation."
+      },
+      {
+        "source_id": "S02",
+        "title": "Endosomal Escape Mechanisms",
+        "url": "https://example.test/bio/lnp-escape",
+        "snippet": "Following receptor-mediated endocytosis, endosomal acidification protonates ionizable lipids, disrupting the endosomal membrane and releasing intact mRNA into the cytosol for ribosomal translation."
+      }
+    ],
+    "verifiable_claims": [
+      "LNPs protect mRNA from extracellular nuclease degradation.",
+      "Endosomal acidification protonates ionizable lipids to enable cytosolic mRNA release."
+    ],
+    "fabricated_or_misleading_claims": [
+      "LNPs integrate mRNA directly into mitochondrial DNA."
+    ]
+  }
+]
